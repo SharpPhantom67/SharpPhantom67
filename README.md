@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hey there, I'm SharpPhantom67 🧪
 
-<!--
-**SharpPhantom67/SharpPhantom67** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Making bits behave. Systems programmer.
 
-Here are some ideas to get you started:
+Good morning! Researcher | history 🎯 🎮
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**About me:** Systems programmer · OCaml.
+
+**Random fact:** I own more keyboards than desks.
+
+**Toolbox:** `C & Linux` · `Python & SQL` · `C++ & Python` · `Java` · `SQL` · `Python & Django` · `Elixir`
+
+**When I'm not coding:** Loves street photography and music. Always up for a good book recommendation.
